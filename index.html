@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Redirect SIPI</title>
+</head>
+<body>
+
+<h2>Sedang membuka data kapal...</h2>
+
+<script>
+const sipi = "45.25.1198.5267.00707";
+
+navigator.clipboard.writeText(sipi)
+.then(() => {
+    window.location.href =
+    "https://integrasi.djpt.kkp.go.id/temanspb2017/mobile/daftarkapal.php?id=ade55409d1224074754035a5a937d2e0";
+})
+.catch(() => {
+    alert("Nomor SIPI: " + sipi);
+    window.location.href =
+    "https://integrasi.djpt.kkp.go.id/temanspb2017/mobile/daftarkapal.php?id=ade55409d1224074754035a5a937d2e0";
+});
+</script>
+
+</body>
+</html>
